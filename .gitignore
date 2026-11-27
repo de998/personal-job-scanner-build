@@ -1,0 +1,23 @@
+# macOS / editors
+.DS_Store
+*.code-workspace
+
+# Python / Node
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# .NET build output
+bin/
+obj/
+*.app/
+
+# Private candidate data and scan output (never commit these)
+candidate_profile*.json
+*.pdf
+.env
+weekly_reports/
+latest_run_dir.txt
+.job_scan.lock
+*.log

@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source": "Europe Language Jobs Chinese",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "china_market_commercial",
+      "query": "Mandarin Chinese international sales business development CRM customer operations visa support",
+      "url": "https://www.europelanguagejobs.com/jobs-for-Chinese-speakers"
+    },
+    {
+      "source": "Europe Language Jobs Visa Support",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "china_market_commercial",
+      "query": "visa support Mandarin Chinese international sales business development customer operations",
+      "url": "https://www.europelanguagejobs.com/jobs-with-visa-support"
+    },
+    {
+      "source": "Relocate.me International Jobs",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "commercial_operations",
+      "query": "relocation visa sponsorship China market business development commercial customer operations",
+      "url": "https://relocate.me/international-jobs"
+    },
+    {
+      "source": "Relocate.me Data Analytics",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "data_analytics_secondary",
+      "query": "junior data BI reporting analyst relocation visa sponsorship",
+      "url": "https://relocate.me/international-jobs/data-analytics"
+    },
+    {
+      "source": "TikTok Careers Chinese",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "chinese_english_ops_support",
+      "query": "TikTok Chinese Mandarin English operations sales support trust safety",
+      "url": "https://careers.tiktok.com/search?keywords=Chinese"
+    },
+    {
+      "source": "TikTok Careers Operations",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "TikTok operations analyst trust safety marketplace",
+      "url": "https://careers.tiktok.com/search?keywords=operations%20analyst"
+    },
+    {
+      "source": "ByteDance Careers Chinese",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "chinese_english_ops_support",
+      "query": "ByteDance Chinese Mandarin English operations sales support",
+      "url": "https://jobs.bytedance.com/en/position?keywords=Chinese"
+    },
+    {
+      "source": "ByteDance Careers Operations",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "ByteDance operations analyst business operations",
+      "url": "https://jobs.bytedance.com/en/position?keywords=operations%20analyst"
+    },
+    {
+      "source": "Huawei Europe Careers",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "chinese_english_ops_support",
+      "query": "Huawei Europe sales support analyst Chinese Mandarin English",
+      "url": "https://career.huawei.com/reccampportal/euportal/portal/recruitment-social.html"
+    },
+    {
+      "source": "Huawei Europe Teamtailor",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "chinese_english_ops_support",
+      "query": "Huawei Europe sales operations business development support",
+      "url": "https://huaweidusseldorf-1719303222.teamtailor.com/jobs"
+    },
+    {
+      "source": "Huawei Research Germany",
+      "country": "Germany",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "Huawei Germany research assistant project analyst operations",
+      "url": "https://huaweiresearchcentergermanyaustria.teamtailor.com/jobs"
+    },
+    {
+      "source": "Lenovo Careers",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "chinese_english_ops_support",
+      "query": "Lenovo Europe sales operations account manager analyst customer success",
+      "url": "https://jobs.lenovo.com/en_US/careers/SearchJobs"
+    },
+    {
+      "source": "Wise Operations",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "Wise operations analyst customer operations payments",
+      "url": "https://wise.jobs/operations"
+    },
+    {
+      "source": "Wise Analytics",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "data_analytics_secondary",
+      "query": "Wise analytics data analyst operations",
+      "url": "https://wise.jobs/analytics"
+    },
+    {
+      "source": "Wise All Jobs",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "mixed",
+      "query": "Wise customer operations analyst risk payments support",
+      "url": "https://wise.jobs/"
+    },
+    {
+      "source": "Booking.com Careers",
+      "country": "Netherlands",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "Booking operations analyst customer service data analyst Amsterdam",
+      "url": "https://jobs.booking.com/"
+    },
+    {
+      "source": "Booking.com Data Analytics",
+      "country": "Netherlands",
+      "country_priority": "secondary",
+      "role_track": "data_analytics_secondary",
+      "query": "Booking data analytics analyst Amsterdam",
+      "url": "https://careers.booking.com/teams/data-science-analytics/"
+    },
+    {
+      "source": "Bolt Open Roles",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "Bolt operations analyst sales operations business development",
+      "url": "https://bolt.eu/en/careers/positions/"
+    },
+    {
+      "source": "Bolt Data Analytics",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "data_analytics_secondary",
+      "query": "Bolt data analytics analyst",
+      "url": "https://bolt.eu/en/careers/teams/data-analytics/"
+    },
+    {
+      "source": "Wolt Jobs",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "Wolt operations analyst merchant support sales operations",
+      "url": "https://careers.wolt.com/en/jobs"
+    },
+    {
+      "source": "Wolt Analytics Data Science",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "data_analytics_secondary",
+      "query": "Wolt analytics data science analyst",
+      "url": "https://careers.wolt.com/en/teams/analytics-data-science"
+    },
+    {
+      "source": "Amazon Operations",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "Amazon operations analyst vendor operations seller support",
+      "url": "https://www.amazon.jobs/en/search?base_query=operations%20analyst"
+    },
+    {
+      "source": "Amazon Data Analyst",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "data_analytics_secondary",
+      "query": "Amazon data analyst business analyst",
+      "url": "https://www.amazon.jobs/en/search?base_query=data%20analyst"
+    },
+    {
+      "source": "Microsoft Business Analyst",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "data_analytics_secondary",
+      "query": "Microsoft business analyst Power BI operations",
+      "url": "https://jobs.careers.microsoft.com/global/en/search?q=business%20analyst"
+    },
+    {
+      "source": "Microsoft Operations",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "Microsoft operations analyst customer success sales operations",
+      "url": "https://jobs.careers.microsoft.com/global/en/search?q=operations%20analyst"
+    },
+    {
+      "source": "Google Business Operations",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "Google business operations analyst sales operations",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/?q=business%20operations%20analyst"
+    },
+    {
+      "source": "Apple Operations",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "Apple operations analyst business analyst Chinese Mandarin",
+      "url": "https://jobs.apple.com/en-us/search?search=operations%20analyst"
+    },
+    {
+      "source": "Salesforce Customer Success",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "sales_customer_success",
+      "query": "Salesforce customer success sales operations analyst",
+      "url": "https://careers.salesforce.com/en/jobs/?search=customer%20success"
+    },
+    {
+      "source": "SAP Business Analyst",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "data_analytics_secondary",
+      "query": "SAP business analyst BI SQL operations",
+      "url": "https://jobs.sap.com/search/?q=business%20analyst"
+    },
+    {
+      "source": "IBM Business Analyst",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "operations_analytics",
+      "query": "IBM business analyst consulting operations",
+      "url": "https://www.ibm.com/careers/search?field_keyword_18[0]=business%20analyst"
+    },
+    {
+      "source": "TikTok Internships Chinese Operations",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "internship_chinese_ops",
+      "query": "TikTok internship graduate Chinese Mandarin operations trust safety",
+      "url": "https://careers.tiktok.com/search?keywords=intern%20Chinese"
+    },
+    {
+      "source": "ByteDance Internships Chinese Operations",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "internship_chinese_ops",
+      "query": "ByteDance internship graduate Chinese Mandarin operations",
+      "url": "https://jobs.bytedance.com/en/position?keywords=intern%20Chinese"
+    },
+    {
+      "source": "Huawei Europe Internships",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "internship_chinese_ops",
+      "query": "Huawei Europe internship graduate trainee business operations",
+      "url": "https://huaweidusseldorf-1719303222.teamtailor.com/jobs"
+    },
+    {
+      "source": "Huawei Research Germany Internships",
+      "country": "Germany",
+      "country_priority": "secondary",
+      "role_track": "internship_ops_analytics",
+      "query": "Huawei Germany internship graduate trainee research assistant analyst",
+      "url": "https://huaweiresearchcentergermanyaustria.teamtailor.com/jobs"
+    },
+    {
+      "source": "Lenovo Internships Early Career",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "internship_sales_ops",
+      "query": "Lenovo internship graduate sales operations business analyst",
+      "url": "https://jobs.lenovo.com/en_US/careers/SearchJobs"
+    },
+    {
+      "source": "Wise Internships Graduate",
+      "country": "Europe",
+      "country_priority": "secondary",
+      "role_track": "internship_ops_analytics",
+      "query": "Wise internship graduate analyst operations",
+      "url": "https://wise.jobs/"
+    },
+    {
+      "source": "Booking.com Internships Graduate",
+      "country": "Netherlands",
+      "country_priority": "secondary",
+      "role_track": "internship_ops_analytics",
+      "query": "Booking internship graduate analyst operations data",
+      "url": "https://jobs.booking.com/"
+    },
+    {
+      "source": "Amazon Internships Operations",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "internship_ops_analytics",
+      "query": "Amazon internship graduate operations analyst business analyst",
+      "url": "https://www.amazon.jobs/en/search?base_query=intern%20operations"
+    },
+    {
+      "source": "Microsoft Internships Business",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "internship_ops_analytics",
+      "query": "Microsoft internship graduate business analyst operations",
+      "url": "https://jobs.careers.microsoft.com/global/en/search?q=intern%20business"
+    },
+    {
+      "source": "SAP Internships Business Analyst",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "internship_ops_analytics",
+      "query": "SAP internship graduate business analyst operations BI",
+      "url": "https://jobs.sap.com/search/?q=intern%20business%20analyst"
+    },
+    {
+      "source": "IrishJobs Mandarin and International Sales",
+      "country": "Ireland",
+      "country_priority": "primary",
+      "role_track": "china_market_commercial",
+      "query": "Ireland Mandarin Chinese international sales business development account executive visa sponsorship",
+      "url": "https://www.irishjobs.ie/jobs/mandarin"
+    },
+    {
+      "source": "Careers in Poland",
+      "country": "Poland",
+      "country_priority": "primary",
+      "role_track": "china_market_commercial",
+      "query": "Poland Mandarin Chinese business development sales operations customer success work permit",
+      "url": "https://www.careersinpoland.com/jobs"
+    },
+    {
+      "source": "Jobs in Malta",
+      "country": "Malta",
+      "country_priority": "primary",
+      "role_track": "customer_operations_risk",
+      "query": "Malta Mandarin Chinese VIP CRM iGaming customer operations sales support",
+      "url": "https://jobsinmalta.com/"
+    },
+    {
+      "source": "KeepMePosted Malta",
+      "country": "Malta",
+      "country_priority": "primary",
+      "role_track": "customer_operations_risk",
+      "query": "Malta Mandarin Chinese VIP CRM iGaming customer operations sales support",
+      "url": "https://keepmeposted.com.mt/"
+    },
+    {
+      "source": "Teleperformance Greece Chinese",
+      "country": "Greece",
+      "country_priority": "low",
+      "role_track": "chinese_english_ops_support",
+      "query": "Chinese Mandarin English customer support Greece relocation",
+      "url": "https://tp-greece.com/jobs/chinese-speaking-customer-service-jobs/"
+    },
+    {
+      "source": "Foundever Cyprus",
+      "country": "Cyprus",
+      "country_priority": "primary",
+      "role_track": "china_market_commercial",
+      "query": "Cyprus Mandarin Chinese customer operations CRM VIP account manager relocation",
+      "url": "https://jobs.foundever.com/go/Jobs-in-Cyprus/9235600/"
+    },
+    {
+      "source": "CareerHound Remote",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "remote_opportunities",
+      "query": "remote operations analyst customer support",
+      "url": "https://www.careerhound.io"
+    },
+    {
+      "source": "Himalayas Remote Jobs",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "remote_opportunities",
+      "query": "remote operations analyst customer support",
+      "url": "https://himalayas.app"
+    },
+    {
+      "source": "Remote.co",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "remote_opportunities",
+      "query": "remote operations analyst customer support",
+      "url": "https://remote.co"
+    },
+    {
+      "source": "We Work Remotely",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "remote_opportunities",
+      "query": "remote operations analyst customer support",
+      "url": "https://weworkremotely.com"
+    },
+    {
+      "source": "Remote OK",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "remote_opportunities",
+      "query": "remote operations analyst customer support",
+      "url": "https://remoteok.com"
+    },
+    {
+      "source": "Remotive",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "remote_opportunities",
+      "query": "remote operations analyst customer support",
+      "url": "https://remotive.com"
+    },
+    {
+      "source": "BilingualJobs.io",
+      "country": "Global",
+      "country_priority": "secondary",
+      "role_track": "remote_opportunities",
+      "query": "bilingual Chinese English remote jobs",
+      "url": "https://bilingualjobs.io/remote"
+    }
+  ]
+}
