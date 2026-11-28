@@ -66,4 +66,4 @@ Then open the app, choose **New candidate**, select your CV, add target countrie
 - The scanner reads public web pages. Respect each site's terms of use and rate limits
 
 ## Status
-Personal project, actively changed. No license has been chosen yet, so all rights are reserved by default.
+Personal project, actively changed. Released under the MIT License. [LICENSE](LICENSE). All rights are reserved by default.
